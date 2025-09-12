@@ -1,0 +1,369 @@
+/*Reset CSS*/
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'roboto', sans-serif;
+}
+
+body {
+    background-color: #FFF;
+}
+
+section{
+   margin-top: 150px;
+   min-height: 100vh;
+}
+
+/*Conteudo da primeira section*/
+
+.principal-content {
+    margin: 0 auto;
+    max-width: 1440px;
+    height: 520px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+}
+
+.conteudo-capa {
+    width: 520px;
+    height: 168px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 24px;
+}
+
+.conteudo-capa h1 {
+    font-size: 48px;
+    font-weight: bold;
+    color: #000;
+}
+
+.conteudo-capa p {
+    font-size: 24px;
+    color: #000;
+}
+
+.conteudo-capa button {
+    width: 240px;
+    height: 48px;
+    border: 1px solid #000;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    background-color: #FFF;
+}
+
+.button-principal {
+    display: flex;
+    gap: 12px;
+}
+
+.principal-content img {
+    width: 520px;
+    height: 400px;
+    object-fit: cover;
+}
+
+.principal-content .btn-compre {
+    color: #FFF;
+    background-color: #000;
+}
+
+/*Conteudo segunda section*/
+
+.second-content{
+    margin: 0 auto;
+    max-width: 1440px;
+    height: 800px;
+    display: flex;
+    align-items: center;
+    justify-content:  space-evenly;
+    gap: 60px;
+}
+
+.conteudo-meio{
+    width: 520px;
+    height: 168px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 24px;
+}
+
+.conteudo-meio h2{
+    font-size: 40px;
+    font-weight: bold;
+    color: #000;
+}
+
+.conteudo-meio p{
+    font-size: 16px;
+    color: #000;
+}
+
+.conteudo-meio button{
+    width: 240px;
+    height: 48px;
+    border: 1px solid #000;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    color: #FFF;
+    background-color: #000;
+}
+
+.card-total{
+    width: 520px;
+    height: 680px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.card01{
+    width: 520px;
+    height: 320px;
+    display: flex;
+    gap: 40px;
+    overflow: hidden;
+}
+
+.card02{
+    width: 520px;
+    height: 320px;
+    display: flex;
+    gap: 40px;
+}
+
+.card-total img{
+    width: 100%;
+    height: 240px;
+    border-radius: 6px 6px 0 0;
+    object-fit: cover;
+}
+
+.content-card{
+    width: 240px;
+    height: 320px;
+    border-radius: 6px 6px 0 0;
+    border: 2px solid #F2F2EB;
+    display: flex;
+    flex-direction: column;
+}
+
+.content-card p{
+    font-size: 16px;
+    padding: 8px;
+}
+
+.content-card h5{
+    font-size: 20px;
+    font-weight: bold;
+    padding: 6px;
+}
+
+/*Conteudo terceira section*/
+
+.terceiro-content{
+    margin: 0 auto;
+    max-width: 1440px;
+    height: 504px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+}
+
+.content-reviw{
+    width: 510px;
+    height: 144px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.content-reviw h2{
+    font-size: 40px;
+    font-weight: bold;
+    color: #000;
+    margin-bottom: 8px;
+}
+
+.content-reviw p{
+    font-size: 16px;
+    color: #000;
+}
+
+.comentarios{
+    width: 520px;
+    height: 384px;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    padding: 20px;
+}
+
+.comentarios01{
+    width: 520px;
+    height: 152px;
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+}
+    
+.comentarios02{
+    width: 520px;
+    height: 152px;
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+}
+
+.card-comentarios{
+    background-color: #F2F2EB;
+    width: 240px;
+    height: 152px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    border-radius: 6px;
+}
+
+.user{
+    width: 208px;
+    height: 32px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-direction: row;
+    gap: 8px;
+}
+
+.user img{
+    width: 32px;
+    height: 32px;
+    border-radius: 32px;
+}
+
+.user p{
+    font-size: 16px;
+}
+
+/*Rodape*/
+
+footer{
+    margin: 0 auto;
+    max-width: 1440px;
+    height: 220px;
+    display: flex;
+   justify-content: space-evenly;
+   align-items: center;
+   font-weight: bold;
+   font-size: 20px;
+}
+
+/*Formulário*/
+
+.formulario-total{
+    margin: 0 auto;
+    max-width: 1440px;
+    height: 468px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+}
+
+.contato{
+    width: 520px;
+    height: 96px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 24px;
+}
+
+.contato h2{
+    font-size: 40px;
+    font-weight: bold;
+    color: #000;
+}
+
+.contato p{
+    font-size: 16px;
+    color: #000;
+}
+
+.formulario{
+    width: 520px;
+    height: 348px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 40px;
+}
+
+.agrupar{
+    width: 520px;
+    height: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+}
+
+.agrupar label{
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.agrupar input{
+    width: 520px;
+    height: 36px;
+    border-radius: 6px;
+    border: 1px solid #F2F2EB ;
+    
+}
+
+.agrupar textarea{
+    width: 520px;
+    height: 36px;
+    border-radius: 6px;
+    border: 1px solid #F2F2EB ;
+    resize: none;
+}
+
+.button-form{
+    width: 520px;
+    height: 48px;
+    border: 1px solid #000;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    color: #FFF;
+    background-color: #000;
+}
+
+.espaco{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+::placeholder{
+    font-size: 14px;
+}
