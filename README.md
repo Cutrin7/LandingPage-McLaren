@@ -30,6 +30,7 @@ LandingPage-McLaren/
 │── assets/           # Imagens e recursos visuais
 │── README.md         # Documentação do projeto
 
+
 👨‍💻 Autor
 
 Desenvolvido por Vitor Cutrin.
