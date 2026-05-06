@@ -31,6 +31,4 @@ LandingPage-McLaren/
 │── README.md         # Documentação do projeto
 
 
-👨‍💻 Autor
-
 Desenvolvido por Vitor Cutrin.
